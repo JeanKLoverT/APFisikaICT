@@ -1,0 +1,264 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Physics and ICT Academic Prompt</title>
+
+    <style>
+        /* ================= GENERAL STYLE ================= */
+        body {
+            margin: 0;
+            font-family: Arial, sans-serif;
+            background-color: #0f172a;
+            color: white;
+        }
+
+        h1, h2, h3 {
+            margin: 0;
+        }
+
+        .section {
+            padding: 60px 20px;
+            text-align: center;
+        }
+
+        /* ================= HEADER ================= */
+        header {
+            background-color: #1e293b;
+            padding: 20px;
+            position: sticky;
+            top: 0;
+            z-index: 1000;
+
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+        }
+
+        .header-left {
+            flex: 1;
+            text-align: center;
+        }
+
+        nav {
+            margin-top: 15px;
+        }
+
+        nav a {
+            color: #38bdf8;
+            text-decoration: none;
+            margin: 0 12px;
+            font-weight: bold;
+            padding: 8px 12px;
+            border-radius: 8px;
+            transition: all 0.3s ease;
+        }
+
+        nav a:hover {
+            background-color: #38bdf8;
+            color: #0f172a;
+        }
+
+        /* SCHOOL LOGO */
+
+        .school-logo {
+            height: 60px;
+            transition: transform 0.3s ease, filter 0.3s ease;
+        }
+
+        .school-logo:hover {
+            transform: scale(1.08);
+            filter: drop-shadow(0 0 10px rgba(56,189,248,0.8));
+        }
+
+        /* ================= HERO SECTION ================= */
+        .hero {
+            padding: 100px 20px;
+            background: linear-gradient(to right, #1e3a8a, #0f172a);
+        }
+
+        .hero h2 {
+            font-size: 38px;
+            margin-bottom: 15px;
+        }
+
+        .hero p {
+            font-size: 18px;
+            color: #cbd5e1;
+            max-width: 700px;
+            margin: 0 auto;
+        }
+
+        /* ================= TITLE HOVER EFFECT ================= */
+        header h1,
+        .hero h2,
+        .hero p {
+            transition: all 0.4s ease;
+        }
+
+        header h1:hover,
+        .hero h2:hover,
+        .hero p:hover {
+            transform: scale(1.05);
+            text-shadow: 0 0 15px rgba(56, 189, 248, 0.8);
+            color: #38bdf8;
+        }
+
+        /* ================= TEAM SECTION ================= */
+        .team {
+            display: flex;
+            justify-content: center;
+            gap: 30px;
+            flex-wrap: wrap;
+            margin-top: 40px;
+        }
+
+        .member {
+            text-align: center;
+        }
+
+        .member img {
+            width: 200px;
+            height: 200px;
+            object-fit: cover;
+            border-radius: 20px;
+            transition: transform 0.4s ease, box-shadow 0.4s ease;
+        }
+
+        .member img:hover {
+            transform: scale(1.08);
+            box-shadow: 0 0 25px rgba(56, 189, 248, 0.8);
+        }
+
+        .member p {
+            margin-top: 12px;
+            font-weight: bold;
+        }
+
+        /* ================= TOPICS SECTION ================= */
+        .topics {
+            display: flex;
+            justify-content: center;
+            gap: 20px;
+            flex-wrap: wrap;
+            margin-top: 40px;
+        }
+
+        .card {
+            background-color: #1e293b;
+            padding: 25px;
+            width: 250px;
+            border-radius: 15px;
+            transition: transform 0.3s ease, box-shadow 0.3s ease;
+        }
+
+        .card:hover {
+            transform: translateY(-8px);
+            box-shadow: 0 0 20px rgba(56, 189, 248, 0.6);
+        }
+
+        /* ================= FOOTER ================= */
+        footer {
+            background-color: #1e293b;
+            padding: 20px;
+            text-align: center;
+            margin-top: 50px;
+            font-size: 14px;
+            color: #94a3b8;
+        }
+    </style>
+</head>
+
+<body>
+
+    <!-- HEADER -->
+    <header>
+
+        <div class="header-left">
+            <h1>Physics and ICT Academic Prompt</h1>
+            <h2>Santa Laurensia Junior Highschool</h2>
+
+            <nav>
+                <a href="index.html">Home</a>
+                <a href="electricity.html">Electricity</a>
+                <a href="matter.html">Matter & Atom</a>
+                <a href="magnetism.html">Magnetism</a>
+                <a href="measurements.html">Measurements</a>
+                <a href="references.html">References</a>
+            </nav>
+        </div>
+
+        <img src="Laurensia logo.png" class="school-logo" alt="School Logo">
+
+    </header>
+
+    <!-- HERO SECTION -->
+    <section class="hero section">
+        <h2>Exploring Physics</h2>
+        <p>
+            Discover how measurements, matter and atoms, electricity, energy, 
+            and magnetism are connected through scientific principles and technology.
+        </p>
+    </section>
+
+    <!-- TEAM SECTION -->
+    <section class="section">
+        <h2>Our Team</h2>
+
+        <div class="team">
+            <div class="member">
+                <img src="member1.webp" alt="Phoenix Lee Susanto">
+                <p>Phoenix Lee Susanto</p>
+            </div>
+
+            <div class="member">
+                <img src="member2.jpg" alt="Joanna Michelle Wibisono">
+                <p>Joanna Michelle Wibisono</p>
+            </div>
+
+            <div class="member">
+                <img src="member3.webp" alt="James Alexander Lie">
+                <p>James Alexander Lie</p>
+            </div>
+
+            <div class="member">
+                <img src="member4.jpg" alt="Teresia Beatrice Antyanto">
+                <p>Teresia Beatrice Antyanto</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- TOPICS SECTION -->
+    <section class="section">
+        <h2>Topics We Chose</h2>
+
+        <div class="topics">
+            <div class="card">
+                <h3>Measurements</h3>
+                <p>Using tools like the vernier caliper and triple beam balance to measure accurately.</p>
+            </div>
+
+            <div class="card">
+                <h3>Matter & Atom</h3>
+                <p>Understanding atomic structure and how matter forms everything around us.</p>
+            </div>
+
+            <div class="card">
+                <h3>Electricity & Energy</h3>
+                <p>Exploring series and parallel circuits and the relationship between voltage, current, and resistance.</p>
+            </div>
+
+            <div class="card">
+                <h3>Magnetism</h3>
+                <p>Studying magnetic fields and how magnetism connects to electricity.</p>
+            </div>           
+        </div>
+    </section>
+
+    <!-- FOOTER -->
+    <footer>
+        Academic Prompt | ICT & Physics | 2026
+    </footer>
+
+</body>
+</html>

@@ -1,0 +1,296 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+<meta charset="UTF-8">
+<title>Matter & Atom | Physics Project</title>
+
+<style>
+
+/* GENERAL */
+
+html{
+scroll-behavior:smooth;
+}
+
+body{
+margin:0;
+font-family:Arial, sans-serif;
+background-color:#0f172a;
+color:white;
+background-image:
+radial-gradient(circle at 20% 20%, rgba(56,189,248,0.08), transparent 40%),
+radial-gradient(circle at 80% 80%, rgba(59,130,246,0.08), transparent 40%);
+}
+
+/* TEXT HOVER */
+
+h1,h2,p{
+transition:all 0.4s ease;
+}
+
+h1:hover,
+h2:hover,
+p:hover{
+transform:scale(1.03);
+text-shadow:0 0 12px rgba(56,189,248,0.8);
+color:#38bdf8;
+}
+
+/* HEADER */
+
+header{
+background:#1e293b;
+padding:20px;
+text-align:center;
+position:sticky;
+top:0;
+z-index:1000;
+}
+
+nav{
+margin-top:10px;
+}
+
+nav a{
+color:#38bdf8;
+text-decoration:none;
+margin:0 12px;
+font-weight:bold;
+padding:8px 12px;
+border-radius:8px;
+transition:all 0.3s ease;
+}
+
+nav a:hover{
+background:#38bdf8;
+color:#0f172a;
+}
+
+/* SECTIONS */
+
+.section{
+padding:60px 20px;
+text-align:center;
+}
+
+.container{
+max-width:1000px;
+margin:auto;
+}
+
+/* CONTENT CARDS */
+
+.card{
+background:#1e293b;
+padding:30px;
+border-radius:15px;
+margin-top:30px;
+transition:all 0.4s ease;
+}
+
+.card:hover{
+transform:scale(1.02);
+box-shadow:0 0 25px rgba(56,189,248,0.7);
+}
+
+/* EMBEDS */
+
+iframe{
+width:90%;
+max-width:950px;
+height:600px;
+border:none;
+border-radius:12px;
+transition:all 0.35s ease;
+}
+
+iframe:hover{
+transform:scale(1.03);
+box-shadow:0 0 25px rgba(56,189,248,0.8);
+}
+
+/* VIDEO */
+
+.video-player{
+width:90%;
+max-width:950px;
+height:500px;
+border-radius:12px;
+transition:all 0.35s ease;
+}
+
+.video-player:hover{
+transform:scale(1.04);
+box-shadow:0 0 25px rgba(56,189,248,0.8);
+}
+
+/* SIMULATION GRID */
+
+.sim-grid{
+display:flex;
+flex-direction:column;
+align-items:center;
+gap:40px;
+margin-top:25px;
+}
+
+/* QUIZ LINKS */
+
+.quiz-links{
+margin-top:25px;
+display:flex;
+flex-direction:column;
+gap:18px;
+}
+
+.quiz-btn{
+background:#0f172a;
+color:#38bdf8;
+padding:18px;
+border-radius:12px;
+text-decoration:none;
+font-weight:bold;
+border:1px solid rgba(56,189,248,0.4);
+transition:all 0.35s ease;
+}
+
+.quiz-btn:hover{
+transform:scale(1.05);
+box-shadow:0 0 20px rgba(56,189,248,0.8);
+background:#1e293b;
+}
+
+/* FOOTER */
+
+footer{
+background:#1e293b;
+padding:20px;
+text-align:center;
+margin-top:60px;
+color:#94a3b8;
+font-size:14px;
+}
+
+</style>
+</head>
+
+<body>
+
+<header>
+
+<h1>Physics and ICT Academic Prompt</h1>
+
+<nav>
+<a href="index.html">Home</a>
+<a href="electricity.html">Electricity</a>
+<a href="matter.html">Matter & Atom</a>
+<a href="magnetism.html">Magnetism</a>
+<a href="measurements.html">Measurements</a>
+<a href="references.html">References</a>
+</nav>
+
+</header>
+
+<!-- TITLE -->
+
+<section class="section">
+<div class="container card">
+<h2>⚛ Matter & Atomic Structure</h2>
+</div>
+</section>
+
+<!-- VIDEO SECTION -->
+
+<section class="section">
+<div class="container card">
+
+<h2>📺 Learning Video</h2>
+
+<iframe 
+class="video-player"
+src="https://www.youtube.com/embed/Usf8O4pKKQc"
+allowfullscreen>
+</iframe>
+
+</div>
+</section>
+
+<!-- PHET SIMULATIONS -->
+
+<section class="section">
+<div class="container card">
+
+<h2>🔬 Interactive Simulations</h2>
+
+<div class="sim-grid">
+
+<iframe
+src="https://phet.colorado.edu/sims/html/build-an-atom/latest/build-an-atom_en.html">
+</iframe>
+
+<iframe
+src="https://phet.colorado.edu/sims/html/build-a-molecule/latest/build-a-molecule_en.html">
+</iframe>
+
+</div>
+
+</div>
+</section>
+
+<!-- THEORY PDF -->
+
+<section class="section">
+<div class="container card">
+
+<h2>📄 Theory</h2>
+
+<iframe src="theory - atom.pdf"></iframe>
+
+</div>
+</section>
+
+<!-- PRESENTATION -->
+
+<section class="section">
+<div class="container card">
+
+<h2>📊 Presentation</h2>
+
+<iframe src="PPT - atom.pdf"></iframe>
+
+</div>
+</section>
+
+<!-- QUIZZES -->
+
+<section class="section">
+<div class="container card">
+
+<h2>🧠 Practice Quizzes</h2>
+
+<div class="quiz-links">
+
+<a href="https://wordwall.net/resource/108909008" target="_blank" class="quiz-btn">
+Sort Out Mixtures
+</a>
+
+<a href="https://wordwall.net/resource/108909160" target="_blank" class="quiz-btn">
+Separation Of Mixture
+</a>
+
+<a href="https://wordwall.net/resource/108911254" target="_blank" class="quiz-btn">
+Atom and Periodic Table
+</a>
+
+</div>
+
+</div>
+</section>
+
+<footer>
+Academic Prompt | ICT & Physics | 2026
+</footer>
+
+</body>
+</html>

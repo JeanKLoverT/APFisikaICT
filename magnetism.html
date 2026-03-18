@@ -1,0 +1,276 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+<meta charset="UTF-8">
+<title>Measurements | Physics AP</title>
+
+<style>
+
+/* ================= GENERAL ================= */
+
+html{
+scroll-behavior:smooth;
+}
+
+body{
+margin:0;
+font-family:Arial, sans-serif;
+background-color:#0f172a;
+color:white;
+background-image:
+radial-gradient(circle at 20% 20%, rgba(56,189,248,0.08), transparent 40%),
+radial-gradient(circle at 80% 80%, rgba(59,130,246,0.08), transparent 40%);
+}
+
+/* ================= TEXT HOVER EFFECT ================= */
+
+h1,h2,p{
+transition:all 0.4s ease;
+}
+
+h1:hover,
+h2:hover,
+p:hover{
+transform:scale(1.03);
+text-shadow:0 0 12px rgba(56,189,248,0.8);
+color:#38bdf8;
+}
+
+/* ================= HEADER ================= */
+
+header{
+background-color:#1e293b;
+padding:20px;
+text-align:center;
+position:sticky;
+top:0;
+z-index:1000;
+}
+
+nav{
+margin-top:10px;
+}
+
+nav a{
+color:#38bdf8;
+text-decoration:none;
+margin:0 12px;
+font-weight:bold;
+padding:8px 12px;
+border-radius:8px;
+transition:all 0.3s ease;
+}
+
+nav a:hover{
+background-color:#38bdf8;
+color:#0f172a;
+}
+
+/* ================= SECTIONS ================= */
+
+.section{
+padding:60px 20px;
+text-align:center;
+}
+
+.container{
+max-width:1000px;
+margin:auto;
+}
+
+/* ================= CONTENT CARDS ================= */
+
+.card{
+background:#1e293b;
+padding:30px;
+border-radius:15px;
+margin-top:30px;
+transition:all 0.4s ease;
+}
+
+/* CARD HOVER */
+
+.card:hover{
+transform:scale(1.02);
+box-shadow:0 0 25px rgba(56,189,248,0.7);
+}
+
+/* ================= EMBEDS ================= */
+
+iframe{
+width:100%;
+border:none;
+border-radius:12px;
+}
+
+/* ================= VIDEO GRID ================= */
+
+.video-grid{
+display:flex;
+flex-direction:column;
+align-items:center;
+gap:30px;
+margin-top:25px;
+}
+
+.video-player{
+width:85%;
+max-width:900px;
+border-radius:12px;
+transition:all 0.35s ease;
+}
+
+/* VIDEO HOVER EFFECT */
+
+.video-player:hover{
+transform:scale(1.04);
+box-shadow:0 0 25px rgba(56,189,248,0.8);
+}
+
+/* ================= QUIZ LINKS ================= */
+
+.quiz-links{
+margin-top:25px;
+display:flex;
+flex-direction:column;
+gap:18px;
+}
+
+.quiz-btn{
+background:#0f172a;
+color:#38bdf8;
+padding:18px;
+border-radius:12px;
+text-decoration:none;
+font-weight:bold;
+border:1px solid rgba(56,189,248,0.4);
+transition:all 0.35s ease;
+}
+
+.quiz-btn:hover{
+transform:scale(1.05);
+box-shadow:0 0 20px rgba(56,189,248,0.8);
+background:#1e293b;
+}
+
+/* ================= FOOTER ================= */
+
+footer{
+background:#1e293b;
+padding:20px;
+text-align:center;
+margin-top:60px;
+color:#94a3b8;
+font-size:14px;
+}
+
+</style>
+</head>
+
+<body>
+
+<!-- HEADER -->
+
+<header>
+
+<h1>Physics and ICT Academic Prompt</h1>
+
+<nav>
+<a href="index.html">Home</a>
+<a href="electricity.html">Electricity</a>
+<a href="matter.html">Matter & Atom</a>
+<a href="magnetism.html">Magnetism</a>
+<a href="measurements.html">Measurements</a>
+<a href="references.html">References</a>
+</nav>
+
+</header>
+
+<!-- TITLE + DESCRIPTION -->
+
+<section class="section">
+
+<div class="container card">
+
+<h2>Magnetism</h2>
+
+</div>
+
+</section>
+
+<!-- VIDEOS -->
+
+<section class="section">
+
+<div class="container card">
+
+<h2>📺 Learning Videos</h2>
+
+<div class="video-grid">
+
+<h2>Magnetism</h2>
+<video controls class="video-player">
+<source src="Magnetism video.mp4" type="video/mp4">
+</video>
+
+</section>
+
+<!-- THEORY PDF -->
+
+<section class="section">
+
+<div class="container card">
+
+<h2>📄 Theory</h2>
+
+<iframe
+height="600"
+src="theory - magnet.pdf">
+</iframe>
+
+</div>
+
+</section>
+
+<!-- PRESENTATION -->
+
+<section class="section">
+
+<div class="container card">
+
+<h2>📊 Presentation</h2>
+
+<iframe
+height="600"
+src="PPT - magnet.pdf">
+</iframe>
+
+</div>
+
+</section>
+
+<!-- PRACTICE QUIZZES -->
+
+<section class="section">
+
+<div class="container card">
+
+<h2>🧠 Practice Quizzes</h2>
+
+<div class="quiz-links">
+
+<a href="https://play.blooket.com/solo?id=69ac1a9e572efa156e0e04c7" target="_blank" class="quiz-btn">
+Magnetism
+</a>
+
+</section>
+
+<footer>
+
+Academic Prompt | ICT & Physics | 2026
+
+</footer>
+
+</body>
+</html>
